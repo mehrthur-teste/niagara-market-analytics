@@ -1,4 +1,4 @@
--- Synthetic fixture for an empty PostgreSQL database.
+-- Synthetic fixture for an empty PostgreSQL database. 
 BEGIN;
 
 CREATE TABLE Market (
