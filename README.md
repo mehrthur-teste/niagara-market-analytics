@@ -24,5 +24,5 @@ Open **SQL queries** to run the eight assignment queries against their original 
 
 ## Assignment files
 
-- [Group report (Word)](Ass_2_ML_Group4_Report.docx)
+- [Group report (Word)](Ass_2_ML_Group3_Report.docx)
 - [PostgreSQL schema, test data and eight queries](Task%202%20Test%20Data%20and%20Queries.sql)
